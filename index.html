@@ -1,9 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Закрывающий тег</title>
+    <meta name="description" content="Восемь заметок о моём пути вёрстки: первые страницы, адаптив, интерактив и проекты." />
+    <title>Закрывающий тег — мой путь в вёрстке</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -11,8 +15,83 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header content-width">
+      <a class="header__logo" href="#top" aria-label="В начало страницы">&lt;/HTML&gt;</a>
+      <p class="header__eyebrow">мой путь во фронтенде</p>
+      <h1 class="header__title" id="top">закрывающий тег</h1>
+      <p class="header__description">Восемь заметок о том, как я учился собирать страницы — и не бросал, когда что-то ломалось.</p>
+    </header>
+
+    <main class="main content-width">
+      <section class="cards" aria-label="Ретроспектива обучения">
+        <article class="card">
+          <h2 class="card__title">Старт: всё казалось новым</h2>
+          <div class="card__image-wrapper"><img class="card__image" src="./images/card-1.svg" alt="Светлая точка появляется на тёмном фоне" /><span class="card__label">Любопытство</span></div>
+          <div class="card__content"><p>Начиналось всё с базовой вёрстки. Постепенно я разобрался, как из разметки и стилей собрать страницу, которая выглядит не как голый текст.</p><p>Самое приятное — видеть, как несколько понятных правил превращают пустой экран в настоящий интерфейс.</p></div>
+          <div class="card__actions"><button class="card__icon-button" type="button" aria-label="Поставить лайк сердцем"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="heart__contour" d="M19.5 33.2 4.1 17.8C-2.7 10.9 6.9-.5 15 6.1l4.5 3.7L24 6.1c8.1-6.6 17.7 4.8 10.9 11.7L19.5 33.2Z"/><path class="heart__main" d="M19.5 31.4 5.5 17.3C-.2 11.6 7.6 1.8 14.1 7.2l5.4 4.5 5.4-4.5c6.5-5.4 14.3 4.4 8.6 10.1l-14 14.1Z"/><path class="heart__core" d="M19.5 31.4 5.5 17.3C-.2 11.6 7.6 1.8 14.1 7.2l5.4 4.5 5.4-4.5c6.5-5.4 14.3 4.4 8.6 10.1l-14 14.1Z"/></g><path class="heart__sparks" d="m4 5-2-2m33 2 2-2M3 19H0m39 0h-3M8 32l-2 2m27-2 2 2"/></svg></button><button class="button card__like-button" type="button"><span class="button__text">Like</span></button></div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">Первые ошибки — тоже часть пути</h2>
+          <div class="card__image-wrapper"><img class="card__image" src="./images/card-2.svg" alt="Тонкая сетка, в которой постепенно появляется порядок" /><span class="card__label">Терпение</span></div>
+          <div class="card__content"><p>Иногда проверка валится из-за детали вроде имени файла. История с <code>README.md</code> напомнила: мелочей в проекте нет — надо читать замечания и чинить по списку.</p><p>Когда находишь причину и тест наконец проходит, ошибка уже не кажется тупиком.</p></div>
+          <div class="card__actions"><button class="card__icon-button" type="button" aria-label="Поставить лайк сердцем"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="heart__contour" d="M19.5 33.2 4.1 17.8C-2.7 10.9 6.9-.5 15 6.1l4.5 3.7L24 6.1c8.1-6.6 17.7 4.8 10.9 11.7L19.5 33.2Z"/><path class="heart__main" d="M19.5 31.4 5.5 17.3C-.2 11.6 7.6 1.8 14.1 7.2l5.4 4.5 5.4-4.5c6.5-5.4 14.3 4.4 8.6 10.1l-14 14.1Z"/><path class="heart__core" d="M19.5 31.4 5.5 17.3C-.2 11.6 7.6 1.8 14.1 7.2l5.4 4.5 5.4-4.5c6.5-5.4 14.3 4.4 8.6 10.1l-14 14.1Z"/></g><path class="heart__sparks" d="m4 5-2-2m33 2 2-2M3 19H0m39 0h-3M8 32l-2 2m27-2 2 2"/></svg></button><button class="button card__like-button" type="button"><span class="button__text">Like</span></button></div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">Адаптив: один макет — много экранов</h2>
+          <div class="card__image-wrapper"><img class="card__image" src="./images/card-3.svg" alt="Композиция перестраивается из широкой сетки в узкую колонку" /><span class="card__label">Упрямство</span></div>
+          <div class="card__content"><p>На адаптиве быстро понимаешь, что одна ширина экрана — не вся история. Размеры приходится подбирать так, чтобы страница оставалась удобной и на телефоне.</p><p><code>clamp()</code> и медиазапросы помогают сохранить общий ритм, а не собирать отдельный сайт для каждого устройства.</p></div>
+          <div class="card__actions"><button class="card__icon-button" type="button" aria-label="Поставить лайк сердцем"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="heart__contour" d="M19.5 33.2 4.1 17.8C-2.7 10.9 6.9-.5 15 6.1l4.5 3.7L24 6.1c8.1-6.6 17.7 4.8 10.9 11.7L19.5 33.2Z"/><path class="heart__main" d="M19.5 31.4 5.5 17.3C-.2 11.6 7.6 1.8 14.1 7.2l5.4 4.5 5.4-4.5c6.5-5.4 14.3 4.4 8.6 10.1l-14 14.1Z"/><path class="heart__core" d="M19.5 31.4 5.5 17.3C-.2 11.6 7.6 1.8 14.1 7.2l5.4 4.5 5.4-4.5c6.5-5.4 14.3 4.4 8.6 10.1l-14 14.1Z"/></g><path class="heart__sparks" d="m4 5-2-2m33 2 2-2M3 19H0m39 0h-3M8 32l-2 2m27-2 2 2"/></svg></button><button class="button card__like-button" type="button"><span class="button__text">Like</span></button></div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">Графика оживляет детали</h2>
+          <div class="card__image-wrapper"><img class="card__image" src="./images/card-4.svg" alt="Цветные формы и световые линии складываются в композицию" /><span class="card__label">Внимание</span></div>
+          <div class="card__content"><p>Градиенты, фильтры, SVG и шрифты дают много способов настроить настроение страницы. Даже небольшой эффект может сильно изменить впечатление от блока.</p><p>Теперь я чаще замечаю не только то, что «работает», но и какие мелочи делают интерфейс цельным.</p></div>
+          <div class="card__actions"><button class="card__icon-button" type="button" aria-label="Поставить лайк сердцем"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="heart__contour" d="M19.5 33.2 4.1 17.8C-2.7 10.9 6.9-.5 15 6.1l4.5 3.7L24 6.1c8.1-6.6 17.7 4.8 10.9 11.7L19.5 33.2Z"/><path class="heart__main" d="M19.5 31.4 5.5 17.3C-.2 11.6 7.6 1.8 14.1 7.2l5.4 4.5 5.4-4.5c6.5-5.4 14.3 4.4 8.6 10.1l-14 14.1Z"/><path class="heart__core" d="M19.5 31.4 5.5 17.3C-.2 11.6 7.6 1.8 14.1 7.2l5.4 4.5 5.4-4.5c6.5-5.4 14.3 4.4 8.6 10.1l-14 14.1Z"/></g><path class="heart__sparks" d="m4 5-2-2m33 2 2-2M3 19H0m39 0h-3M8 32l-2 2m27-2 2 2"/></svg></button><button class="button card__like-button" type="button"><span class="button__text">Like</span></button></div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">Интерактив — это поведение</h2>
+          <div class="card__image-wrapper"><img class="card__image" src="./images/card-5.svg" alt="Открывающиеся слои показывают скрытое содержимое" /><span class="card__label">Уверенность</span></div>
+          <div class="card__content"><p>Диалоги, <code>details</code> и <code>popover</code> заставили не просто рисовать интерфейс, а думать о его поведении.</p><p>Особенно приятно, когда тест подтверждает, что всё действительно работает, а не только похоже на макет.</p></div>
+          <div class="card__actions"><button class="card__icon-button" type="button" aria-label="Поставить лайк сердцем"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="heart__contour" d="M19.5 33.2 4.1 17.8C-2.7 10.9 6.9-.5 15 6.1l4.5 3.7L24 6.1c8.1-6.6 17.7 4.8 10.9 11.7L19.5 33.2Z"/><path class="heart__main" d="M19.5 31.4 5.5 17.3C-.2 11.6 7.6 1.8 14.1 7.2l5.4 4.5 5.4-4.5c6.5-5.4 14.3 4.4 8.6 10.1l-14 14.1Z"/><path class="heart__core" d="M19.5 31.4 5.5 17.3C-.2 11.6 7.6 1.8 14.1 7.2l5.4 4.5 5.4-4.5c6.5-5.4 14.3 4.4 8.6 10.1l-14 14.1Z"/></g><path class="heart__sparks" d="m4 5-2-2m33 2 2-2M3 19H0m39 0h-3M8 32l-2 2m27-2 2 2"/></svg></button><button class="button card__like-button" type="button"><span class="button__text">Like</span></button></div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">GitHub оказался отдельным квестом</h2>
+          <div class="card__image-wrapper"><img class="card__image" src="./images/card-6.svg" alt="Несколько ветвей сходятся в одну линию" /><span class="card__label">Контроль</span></div>
+          <div class="card__content"><p>Найти настройки репозитория, разобраться с доступом и дождаться проверки — это тоже часть проекта. Когда тест ругается, полезнее найти конкретную причину, чем гадать.</p><p>Теперь хотя бы знаю, куда смотреть и как довести изменения до отправки.</p></div>
+          <div class="card__actions"><button class="card__icon-button" type="button" aria-label="Поставить лайк сердцем"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="heart__contour" d="M19.5 33.2 4.1 17.8C-2.7 10.9 6.9-.5 15 6.1l4.5 3.7L24 6.1c8.1-6.6 17.7 4.8 10.9 11.7L19.5 33.2Z"/><path class="heart__main" d="M19.5 31.4 5.5 17.3C-.2 11.6 7.6 1.8 14.1 7.2l5.4 4.5 5.4-4.5c6.5-5.4 14.3 4.4 8.6 10.1l-14 14.1Z"/><path class="heart__core" d="M19.5 31.4 5.5 17.3C-.2 11.6 7.6 1.8 14.1 7.2l5.4 4.5 5.4-4.5c6.5-5.4 14.3 4.4 8.6 10.1l-14 14.1Z"/></g><path class="heart__sparks" d="m4 5-2-2m33 2 2-2M3 19H0m39 0h-3M8 32l-2 2m27-2 2 2"/></svg></button><button class="button card__like-button" type="button"><span class="button__text">Like</span></button></div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">Проекты собирают всё вместе</h2>
+          <div class="card__image-wrapper"><img class="card__image" src="./images/card-7.svg" alt="Несколько фрагментов складываются в цельную страницу" /><span class="card__label">Опыт</span></div>
+          <div class="card__content"><p>В «Оно тебе надо» и «Посмотри в окно» было много не только кода, но и попыток. Иногда проект не проходит тесты, зато сразу видно конкретное место для правки.</p><p>С каждым следующим заданием я увереннее связываю вёрстку, графику и интерактив.</p></div>
+          <div class="card__actions"><button class="card__icon-button" type="button" aria-label="Поставить лайк сердцем"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="heart__contour" d="M19.5 33.2 4.1 17.8C-2.7 10.9 6.9-.5 15 6.1l4.5 3.7L24 6.1c8.1-6.6 17.7 4.8 10.9 11.7L19.5 33.2Z"/><path class="heart__main" d="M19.5 31.4 5.5 17.3C-.2 11.6 7.6 1.8 14.1 7.2l5.4 4.5 5.4-4.5c6.5-5.4 14.3 4.4 8.6 10.1l-14 14.1Z"/><path class="heart__core" d="M19.5 31.4 5.5 17.3C-.2 11.6 7.6 1.8 14.1 7.2l5.4 4.5 5.4-4.5c6.5-5.4 14.3 4.4 8.6 10.1l-14 14.1Z"/></g><path class="heart__sparks" d="m4 5-2-2m33 2 2-2M3 19H0m39 0h-3M8 32l-2 2m27-2 2 2"/></svg></button><button class="button card__like-button" type="button"><span class="button__text">Like</span></button></div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">Финал — это ещё один старт</h2>
+          <div class="card__image-wrapper"><img class="card__image" src="./images/card-8.svg" alt="Яркая стрелка продолжает путь за край кадра" /><span class="card__label">Вперёд</span></div>
+          <div class="card__content"><p>Сейчас мой главный навык — не угадать с первого раза, а спокойно пройти путь от ошибки до рабочего результата.</p><p>Вёрстка стала понятнее, но впереди ещё много задач. Значит, ставим точку в этом этапе и двигаемся дальше.</p></div>
+          <div class="card__actions"><button class="card__icon-button" type="button" aria-label="Поставить лайк сердцем"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="heart__contour" d="M19.5 33.2 4.1 17.8C-2.7 10.9 6.9-.5 15 6.1l4.5 3.7L24 6.1c8.1-6.6 17.7 4.8 10.9 11.7L19.5 33.2Z"/><path class="heart__main" d="M19.5 31.4 5.5 17.3C-.2 11.6 7.6 1.8 14.1 7.2l5.4 4.5 5.4-4.5c6.5-5.4 14.3 4.4 8.6 10.1l-14 14.1Z"/><path class="heart__core" d="M19.5 31.4 5.5 17.3C-.2 11.6 7.6 1.8 14.1 7.2l5.4 4.5 5.4-4.5c6.5-5.4 14.3 4.4 8.6 10.1l-14 14.1Z"/></g><path class="heart__sparks" d="m4 5-2-2m33 2 2-2M3 19H0m39 0h-3M8 32l-2 2m27-2 2 2"/></svg></button><button class="button card__like-button" type="button"><span class="button__text">Like</span></button></div>
+        </article>
+      </section>
+
+      <footer class="footer">
+        <button class="button save-button" type="button" aria-haspopup="dialog" aria-controls="memory-dialog">
+          <svg class="save-button__icon" aria-hidden="true"><use href="./svg/symbols.svg#floppy"></use></svg>
+          <span class="button__text">Сохранить на память</span>
+        </button>
+      </footer>
+    </main>
+
+    <dialog class="dialog" id="memory-dialog" aria-labelledby="dialog-title">
+      <div class="dialog__content">
+        <svg class="dialog__icon" aria-hidden="true"><use href="./svg/symbols.svg#floppy"></use></svg>
+        <h2 class="dialog__title" id="dialog-title">Сохранить этот путь?</h2>
+        <p class="dialog__text">Ошибки, маленькие победы и новые навыки — всё это теперь часть твоего опыта.</p>
+      </div>
+      <form class="dialog__form" method="dialog"><button class="button dialog__close" type="submit"><span class="button__text">ОК</span></button></form>
+    </dialog>
+
     <script src="./scripts/like.js"></script>
+    <script src="./scripts/modal.js"></script>
   </body>
 </html>

@@ -1,11 +1,33 @@
-/* Опишите в этом файле все keyframes для проекта и стили анимаций иконки Like.
+@keyframes heart-beat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.22); }
+}
 
-Будьте внимательны! Для корректной работы скриптов на этом сайте нужно, чтобы в HTML некоторые классы были названы особым образом:
-✦ like-icon — для svg-иконки анимированного сердца
-✦ card__like-button — для кнопки Like рядом с иконкой
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ is-liked — для обозначения состояния лайкнутой иконки в виде сердца
-✦ button__text — для обозначения текстового элемента внутри кнопки
+@keyframes heart-sparks {
+  0% { opacity: 0; transform: scale(0.5); }
+  50% { opacity: 1; }
+  100% { opacity: 0; transform: scale(1.4); }
+}
 
-*/
+.card__icon-button:hover .like-icon { animation: heart-beat 0.35s ease-in-out; }
+.card__actions:has(.card__like-button:hover) .like-icon { animation: heart-beat 0.35s ease-in-out; }
+.like-icon.is-liked .heart__main { fill: var(--heart-color); }
+.like-icon.is-liked .heart__core { fill: var(--heart-color); transition-delay: 0.03s; }
+.like-icon.is-liked .heart__sparks { transform-origin: center; animation: heart-sparks 0.4s ease-in 0.1s both; }
+
+.card__like-button,
+.save-button,
+.dialog__close { transition-property: color, background-color, transform; }
+
+.button:active { transform: scale(0.97); }
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
